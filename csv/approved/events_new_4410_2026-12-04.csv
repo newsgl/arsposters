@@ -1,0 +1,937 @@
+StartDate,EndDate,PubDate,UniqueID,PerformerType,PerformerName,SameAs,Language,EventType,EventNameRus,EventNameEng,EventNameSrb,CoverImage,SpotifyButton,Section,ShortDescriptionRus,ShortDescriptionEng,ShortDescriptionSrb,LongDescriptionRus,LongDescriptionEng,LongDescriptionSrb,Time,PriceDin,PlaceName,PlaceAddress,GoogleMap,EventPage,SourceName,TicketsLink,OrganizerName,OrganizerPageURL,OrganizerEmail,OrganizerPhone,AgeRestriction,EventCapacity,ImageGallery,TagsRus,TagsEng,TagsSrb
+12/9/2026,12/12/2026,12/4/2026,4410,Organization,Alternative Film/Video,https://alternativefilmvideo.rs/,,Festival,Alternative Film/Video в ДК «Студенческий город»: фестиваль альтернативного кино,Alternative Film/Video at Studentski grad Cultural Centre: experimental film festival,Alternative Film/Video u DK Studentski grad: festival alternativnog filma i videa,https://raw.githubusercontent.com/newsgl/arsposters/main/4410-AlternativeFilmVideo2026.webp,,"Festivals, Movies","Международный фестиваль альтернативного кино и видео, который проходит в Белграде с 1982 года: четыре дня экспериментального кино, открытая дискуссия об архивах и презентация книги. Со среды 9 по субботу 12 декабря, открытие в среду в 20:00, вход на всё свободный.","The international festival of alternative film and video, held in Belgrade since 1982: four days of experimental cinema, an open discussion on archives and a book launch. From Wednesday 9 to Saturday 12 December, opening on Wednesday at 20:00, free entry to everything.","Međunarodni festival alternativnog filma i videa, koji se u Beogradu održava od 1982. godine: četiri dana eksperimentalnog filma, otvorena diskusija o arhivima i promocija knjige. Od srede, 9. decembra, do subote, 12. decembra, otvaranje u sredu u 20.00, ulaz na sve je slobodan.","**Alternative Film/Video** проходит в Белграде с 1982 года. Фестиваль задуман как место встречи художников, теоретиков, критиков и публики: он следит за тем, что происходит в визуальных медиа, и поддерживает новые творческие возможности. Проводит его Академический киноцентр ДК «Студенческий город».
+
+Открытие в среду в 20:00: вечер памяти режиссёра Савы Трифковича (Sava Trifković), покажут его фильмы «Ruke ljubičastih daljina» и «Otkrivanja».
+
+В четверг подборка лучших работ новосадского фестиваля экспериментального кино Experimental Superstars, а после неё корейский полнометражный фильм «Erotic Blossoms in a Dream» режиссёра О Джихён.
+
+В пятницу студенческие короткометражные эссе-фильмы, затем «Slike u međuvremenu»: пять современных короткометражек регионального и международного производства.
+
+В субботу в 12:00 в конференц-зале открытая дискуссия об архивах и сохранении альтернативного кино в регионе, в 18:00 в Малом зале презентация книги Деяна Сретеновича (Dejan Sretenović) «Plastic Jesus: film, politika, performans». Закрывает фестиваль подборка экспериментальных фильмов австрийской художницы **VALIE EXPORT** (Вали Экспорт), представительницы европейского авангарда.
+
+Место: ДК «Студенческий город», Bulevar Zorana Đinđića 179, Новый Белград.
+
+Время: со среды 9 по субботу 12 декабря; открытие в среду в 20:00, в субботу дискуссия в 12:00 и презентация книги в 18:00; время остальных показов пока не опубликовано.
+
+Вход свободный.","**Alternative Film/Video** has been held in Belgrade since 1982. It was conceived as a meeting place for artists, theorists, critics and audiences: the festival follows what is happening in visual media and supports new creative possibilities. It is run by the Academic Film Centre of Studentski grad Cultural Centre.
+
+The opening is on Wednesday at 20:00, an evening in memory of director Sava Trifković with screenings of his films “Ruke ljubičastih daljina” and “Otkrivanja”.
+
+On Thursday there is a selection of the best work from Experimental Superstars, the experimental film festival in Novi Sad, followed by the Korean feature “Erotic Blossoms in a Dream” directed by Oh Ji-hyeon.
+
+On Friday the programme has student short essay films, then “Slike u međuvremenu”, five contemporary short films of regional and international production.
+
+On Saturday at 12:00 the conference hall hosts an open discussion on archives and the preservation of alternative film in the region, and at 18:00 Dejan Sretenović's book “Plastic Jesus: film, politika, performans” is presented in the Small Hall. The festival closes with a selection of experimental films by the Austrian artist **VALIE EXPORT**, a figure of the European avant-garde.
+
+Venue: Studentski grad Cultural Centre, Bulevar Zorana Đinđića 179, New Belgrade.
+
+Time: Wednesday 9 to Saturday 12 December; opening on Wednesday at 20:00, on Saturday a discussion at 12:00 and the book launch at 18:00; times of the other screenings not published yet.
+
+Admission is free.","**Alternative Film/Video** se u Beogradu održava od 1982. godine. Festival je zamišljen kao mesto susreta umetnika, teoretičara, kritičara i publike: prati kretanja u vizuelnim medijima i podržava nove stvaralačke mogućnosti. Organizuje ga Akademski filmski centar Doma kulture Studentski grad.
+
+Otvaranje je u sredu u 20.00, uz veče sećanja na reditelja Savu Trifkovića i projekcije njegovih filmova „Ruke ljubičastih daljina“ i „Otkrivanja“.
+
+U četvrtak je na programu izbor najboljih radova sa novosadskog festivala eksperimentalnog filma Experimental Superstars, a zatim korejski dugometražni film „Erotic Blossoms in a Dream“ u režiji Oh Ji-hyeon.
+
+U petak se prikazuju studentski kratki esejistički filmovi, a posle njih projekat „Slike u međuvremenu“, pet savremenih kratkih filmova regionalne i međunarodne produkcije.
+
+U subotu u 12.00 u konferencijskoj sali počinje otvorena diskusija o arhivima i očuvanju alternativnog filma u regionu, a u 18.00 u Maloj sali je promocija knjige Dejana Sretenovića „Plastic Jesus: film, politika, performans“. Festival se zatvara izborom eksperimentalnih filmova austrijske umetnice **VALIE EXPORT**, predstavnice evropske avangarde.
+
+Mesto: DK Studentski grad, Bulevar Zorana Đinđića 179, Novi Beograd.
+
+Vreme: od srede, 9. decembra, do subote, 12. decembra; otvaranje u sredu u 20.00, u subotu diskusija u 12.00 i promocija knjige u 18.00; satnica ostalih projekcija još nije objavljena.
+
+Ulaz je slobodan.",20:00,0,Dom kulture Studentski grad,"Bulevar Zorana Đinđića 179, 11070 Novi Beograd","44.824750,20.400604",https://t.me/sta_imas_beograd/5069,@sta_imas_beograd,,Dom kulture Studentski grad,https://alternativefilmvideo.rs/,,,,,,"фестиваль, экспериментальное кино, авангард, видеоарт, ДК Студенческий город, Новый Белград, бесплатно","festival, experimental film, avant-garde, video art, Studentski grad, New Belgrade, free","festival, eksperimentalni film, avangarda, video umetnost, Studentski grad, Novi Beograd, besplatno"
+12/15/2026,12/15/2026,12/4/2026,4411,Organization,KinderLand,https://www.instagram.com/kinderland.bw/,,ChildrensEvent,Новогодняя мастерская в KinderLand на Белграде-на-воде: ёлочные игрушки с именем,"New Year workshop at KinderLand, Belgrade Waterfront: personalised tree ornaments",Novogodišnja radionica u KinderLandu na Beogradu na vodi: ukrasi za jelku sa imenom,https://raw.githubusercontent.com/newsgl/arsposters/main/4411-NovogodisnjaRadionicaKinderLand.webp,,"Kids, Master classes","Новогодняя творческая мастерская для малышей: каждый украшает свою игрушку для ёлки (на афише это пряничные звёзды и сердца с именами детей) и забирает её домой. Вторник 15 декабря, с 17:00 до 18:30, 2000 динаров, места бронировать заранее.","A New Year craft workshop for little ones: each child decorates a personalised tree ornament (the poster shows gingerbread stars and hearts with the children's names) and takes it home. Tuesday 15 December, 17:00 to 18:30, 2,000 dinars, book in advance.","Novogodišnja kreativna radionica za mališane: svako dete ukrašava personalizovani ukras za jelku (na plakatu su medenjaci u obliku zvezda i srca sa imenima dece) i nosi ga kući. Utorak, 15. decembar, od 17.00 do 18.30, 2.000 dinara, mesta se rezervišu unapred.","Игрушку, которая в этом году займёт особое место на ёлке, ребёнок может сделать сам. В детском пространстве KinderLand на Белграде-на-воде проходит новогодняя творческая мастерская, где дети вместе делают **персонализированные украшения для ёлки**. На афише это пряничные звёзды и сердца, на которых написаны имена детей.
+
+Малыши украшают свои игрушки так, как им нравится, и забирают готовое домой. Мастерская идёт полтора часа.
+
+Количество мест ограничено, бронировать нужно заранее, через профиль KinderLand в Instagram. Возраст в анонсе не указан, его можно уточнить при бронировании.
+
+Место: KinderLand на Белграде-на-воде, Bulevar Vudroa Vilsona 17 (BW Sole).
+
+Время: вторник, 15 декабря, с 17:00 до 18:30.
+
+Цена: 2000 динаров.
+
+Возраст: в анонсе не указан.","Children can make the ornament that will have a special place on their tree this year. KinderLand, the children's space at Belgrade Waterfront, is holding a New Year craft workshop where kids make **personalised tree decorations** together. The poster shows gingerbread stars and hearts with the children's names written on them.
+
+Each child decorates their ornament the way they like and takes the finished piece home. The workshop lasts an hour and a half.
+
+Places are limited, so book in advance through KinderLand's Instagram profile. The announcement does not give an age range; you can ask about it when you book.
+
+Venue: KinderLand, Bulevar Vudroa Vilsona 17 (BW Sole), Belgrade Waterfront.
+
+Time: Tuesday 15 December, 17:00 to 18:30.
+
+Price: 2,000 dinars.
+
+Age: not stated in the announcement.","Ukras koji će ove godine imati posebno mesto na jelki deca mogu da naprave sama. U dečjem prostoru KinderLand na Beogradu na vodi održava se novogodišnja kreativna radionica na kojoj deca zajedno prave **personalizovane ukrase za jelku**. Na plakatu su medenjaci u obliku zvezda i srca sa ispisanim imenima dece.
+
+Mališani ih ukrašavaju po svom ukusu i gotove nose kući. Radionica traje sat i po.
+
+Broj mesta je ograničen, pa mesto treba rezervisati unapred, preko Instagram profila KinderLanda. Uzrast u najavi nije naveden, pa ga proverite prilikom rezervacije.
+
+Mesto: KinderLand, Bulevar Vudroa Vilsona 17 (BW Sole), Beograd na vodi.
+
+Vreme: utorak, 15. decembar, od 17.00 do 18.30.
+
+Cena: 2.000 dinara.
+
+Uzrast: nije naveden u najavi.",17:00,2000,KinderLand (BW Sole),"Bulevar Vudroa Vilsona 17, BW Sole 2, 11000 Beograd","44.802774,20.448396",https://www.instagram.com/p/DgfiMx7O_Px/,Instagram @kinderland.bw,https://www.instagram.com/kinderland.bw/,KinderLand,https://www.instagram.com/kinderland.bw/,,,,,,"Ёлки и спектакли для детей, мастер-класс, ёлочные игрушки, для детей, KinderLand, Белград на воде","Shows and parties for kids, workshop, Christmas ornaments, for kids, KinderLand, Belgrade Waterfront","Predstave i novogodišnji programi za decu, radionica, ukrasi za jelku, za decu, KinderLand, Beograd na vodi"
+12/20/2026,12/20/2026,12/4/2026,4412,Organization,RO.BO.,https://t.me/pesok_deti_serbia,ru,ChildrensEvent,"«RO.BO. Ёлка» в Future: Дед Мороз, Снегурочка и новогодний олень своими руками","“RO.BO. Yolka” at Future: Ded Moroz, the Snow Maiden and a reindeer to build","„RO.BO. Jelka“ u prostoru Future: Deda Mraz, Snegurica i novogodišnji jelen",https://raw.githubusercontent.com/newsgl/arsposters/main/4412-RoboYolkaFuture.webp,,"Kids, Master classes","Новогодний праздник студии робототехники RO.BO.: игры и танцы с Дедом Морозом и Снегурочкой, а потом инженерная мастерская, где каждый ребёнок соберёт своего новогоднего оленя. Воскресенье 20 декабря, в 11:00 и в 13:00, для детей от 4 лет, 3000 динаров.","A New Year party from RO.BO., a robotics studio for kids: games and dancing with Ded Moroz and the Snow Maiden, then an engineering workshop where every child builds their own New Year reindeer. Sunday 20 December, at 11:00 and 13:00, ages 4+, 3,000 dinars. In Russian.","Novogodišnja proslava studija robotike RO.BO.: igre i ples sa Deda Mrazom i Sneguricom, a zatim inženjerska radionica na kojoj svako dete sklapa svog novogodišnjeg jelena. Nedelja, 20. decembar, u 11.00 i u 13.00, za decu od 4 godine, 3.000 dinara. Na ruskom.","Студия робототехники для детей RO.BO. устраивает свою новогоднюю ёлку, и праздник у неё из двух частей. Сначала весёлые игры и танцы с Дедом Морозом и Снегурочкой. Потом творческая инженерная мастерская: каждый ребёнок соберёт своего **новогоднего оленя**.
+
+В воскресенье два праздника, в 11:00 и в 13:00, можно выбрать удобное время. По афише праздник рассчитан на детей от 4 лет.
+
+Записаться можно в личных сообщениях у Снегурочки, @Rita_ritorika. Места лучше бронировать заранее.
+
+Площадка в анонсе не названа; студия RO.BO. занимается в Future на Кнеза Данила 61, место стоит уточнить при записи. В сентябре студия объявляла там набор в группы для детей от 4 до 6 и от 7 до 9 лет с педагогом Ильёй Раскатовым, и запись туда вёл тот же контакт.
+
+Место: Future, Kneza Danila 61 (в анонсе площадка не названа, уточнить при записи).
+
+Время: воскресенье, 20 декабря, в 11:00 и в 13:00 (два праздника на выбор).
+
+Цена: 3000 динаров.
+
+Возраст: 4+.
+
+Язык: русский.","RO.BO., a robotics studio for children, is throwing its own New Year party, and it comes in two parts. First there are games and dancing with Ded Moroz and the Snow Maiden, the Russian Grandfather Frost and his granddaughter. Then comes a creative engineering workshop where every child builds their own **New Year reindeer**.
+
+There are two parties on Sunday, at 11:00 and 13:00, so you can pick the time that suits you. The poster gives the age as 4+.
+
+Sign up by private message to the Snow Maiden on Telegram, @Rita_ritorika. It is best to book early.
+
+The announcement does not name the venue. The RO.BO. studio holds its classes at Future, Kneza Danila 61, so check the location when you sign up. In September the studio announced groups there for children aged 4 to 6 and 7 to 9 with teacher Ilya Raskatov, and sign-up went through the same contact.
+
+Venue: Future, Kneza Danila 61 (not named in the announcement, check when you sign up).
+
+Time: Sunday 20 December, at 11:00 and 13:00 (two parties to choose from).
+
+Price: 3,000 dinars.
+
+Age: 4+.
+
+Language: Russian.","RO.BO., studio robotike za decu, priprema svoju novogodišnju jelku, a proslava ima dva dela. Prvo su na redu vesele igre i ples sa Deda Mrazom i Sneguricom. Zatim sledi kreativna inženjerska radionica na kojoj svako dete sklapa svog **novogodišnjeg jelena**.
+
+U nedelju su dve proslave, u 11.00 i u 13.00, pa možete da izaberete termin koji vam odgovara. Prema plakatu, program je za decu od 4 godine.
+
+Prijave se primaju u privatnim porukama kod Snegurice na Telegramu, @Rita_ritorika. Mesta je bolje rezervisati unapred.
+
+Mesto održavanja u najavi nije navedeno. Studio RO.BO. radi u prostoru Future u Ulici kneza Danila 61, pa lokaciju proverite prilikom prijave. U septembru je studio tamo najavio grupe za decu od 4 do 6 i od 7 do 9 godina sa pedagogom Iljom Raskatovim, a prijave je primao isti kontakt.
+
+Mesto: Future, Kneza Danila 61 (u najavi nije navedeno, proveriti pri prijavi).
+
+Vreme: nedelja, 20. decembar, u 11.00 i u 13.00 (dve proslave po izboru).
+
+Cena: 3.000 dinara.
+
+Uzrast: 4+.
+
+Jezik: ruski.",11:00,3000,FUTURE (Kneza Danila 61),"Kneza Danila 61, 11060 Beograd","44.807726,20.480520",https://t.me/mamakudaidem/3175,@mamakudaidem,https://t.me/Rita_ritorika,RO.BO. (студия робототехники в FUTURE),https://t.me/pesok_deti_serbia,,,4+,,,"Ёлки и спектакли для детей, ёлка, Дед Мороз, Снегурочка, робототехника, мастерская, для детей, FUTURE, на русском, Вечеринки и ёлки на русском","Shows and parties for kids, New Year party, Ded Moroz, Snow Maiden, robotics, workshop, for kids, FUTURE, in Russian","Predstave i novogodišnji programi za decu, novogodišnja jelka, Deda Mraz, Snežana, robotika, radionica, za decu, FUTURE, na ruskom"
+12/6/2026,12/6/2026,12/4/2026,4413,Organization,Киноклуб «Кино после кино»,https://t.me/kinopsychannel,ru,ScreeningEvent,Киноклуб «Кино после кино» в КЦ «Эмигрантка»: «Под Сильвер-Лэйк» Митчелла,Kino Posle Kino film club at KC Emigrantka: Mitchell's “Under the Silver Lake”,Filmski klub Kino posle kino u KC Emigrantka: „Under the Silver Lake“ Mičela,https://raw.githubusercontent.com/newsgl/arsposters/main/4413-PodSilverLakeKinoPosleKino.webp,,Movies,"Киноклуб «Кино после кино» смотрит неонуарный детектив Дэвида Роберта Митчелла «Под Сильвер-Лэйк» (2018) с Эндрю Гарфилдом и обсуждает его в психологическом ключе с ведущей Юлией Берниковой. Воскресенье 6 декабря, сбор в 17:00, начало в 17:30, 1500 динаров с фуршетом и чаем.","The Kino Posle Kino film club screens David Robert Mitchell's neo-noir mystery “Under the Silver Lake” (2018) with Andrew Garfield, then discusses it from a psychological angle with host Yulia Bernikova. Sunday 6 December, doors 17:00, start 17:30, 1,500 dinars with a light buffet and tea. In Russian.","Filmski klub Kino posle kino prikazuje neo-noar misteriju Dejvida Roberta Mičela „Under the Silver Lake“ (2018) sa Endrjuom Garfildom, a zatim o filmu razgovara iz psihološkog ugla sa voditeljkom Julijom Bernikovom. Nedelja, 6. decembar, okupljanje u 17.00, početak u 17.30, 1.500 dinara uz lagani švedski sto i čaj. Na ruskom.","Сэм знакомится в Лос-Анджелесе с девушкой, а на следующий день она странным образом исчезает. С этого начинается **«Под Сильвер-Лэйк»** (Under the Silver Lake, 2018), загадочный детектив **Дэвида Роберта Митчелла** с Эндрю Гарфилдом и Райли Кио. Его смотрит и обсуждает киноклуб «Кино после кино».
+
+Одержимый идеей её найти, Сэм ищет зацепки во всём, что видит и слышит, находит что-то вроде кода или цепочки тайных посланий и понимает, что оказался в центре глобального заговора. Это неонуар о навязчивом стремлении докопаться до истины, которое уводит за границы здравого смысла. Раньше Митчелл снял хоррор «Оно» (It Follows, 2014). Смотрят фильм на русском языке.
+
+После просмотра его обсуждают в психологическом ключе с ведущей **Юлией Берниковой**. Высказаться может каждый, быть психологом не нужно: встреча для удовольствия, а не психологическая сессия.
+
+В цену входят лёгкий фуршет и чай. Вино и просекко продаются отдельно, безалкогольные напитки можно принести свои. Запись обязательна, в личных сообщениях @yuliyacom.
+
+Место: новый адрес клуба, КЦ «Эмигрантка», Čelopečka 10-1.
+
+Время: воскресенье, 6 декабря, сбор в 17:00, начало показа в 17:30.
+
+Цена: 1500 динаров.
+
+Язык: русский.","Sam meets a young woman in Los Angeles, and the next day she strangely vanishes. So begins **“Under the Silver Lake”** (2018), a mystery thriller by **David Robert Mitchell** with Andrew Garfield and Riley Keough. The Kino Posle Kino film club has picked it.
+
+Obsessed with finding her, Sam looks for clues in everything he sees and hears, comes across something like a code or a chain of secret messages and realises he is at the centre of a global conspiracy. It is a neo-noir about the compulsive urge to get to the truth, an urge that pushes him past common sense. Mitchell also made the horror film “It Follows” (2014). The screening is in Russian.
+
+Afterwards the film is discussed from a psychological angle with host **Yulia Bernikova**. Anyone can speak up, psychologist or not: the evening is for enjoyment rather than a psychology session.
+
+The price includes a light buffet and tea. Wine and prosecco are sold separately, and you may bring your own soft drinks. Booking is required, by private message to @yuliyacom.
+
+Venue: the club's new address, KC Emigrantka, Čelopečka 10-1.
+
+Time: Sunday 6 December, doors 17:00, screening at 17:30.
+
+Price: 1,500 dinars.
+
+Language: Russian.","Sem u Los Anđelesu upoznaje devojku, a ona sutradan na čudan način nestaje. Tako počinje **„Under the Silver Lake“** (2018), misteriozni triler **Dejvida Roberta Mičela** sa Endrjuom Garfildom i Rajli Kio. Film prikazuje i o njemu razgovara filmski klub Kino posle kino.
+
+Opsednut idejom da je pronađe, Sem traži tragove u svemu što vidi i čuje, nailazi na nešto nalik šifri ili nizu tajnih poruka i shvata da se našao u središtu globalne zavere. To je neo-noar o opsesivnoj potrebi da se dođe do istine, koja junaka tera preko granica zdravog razuma. Mičel je ranije snimio horor „It Follows“ (2014). Film se gleda na ruskom.
+
+Posle projekcije o filmu se razgovara iz psihološkog ugla sa voditeljkom **Julijom Bernikovom**. Svako može da kaže šta misli i ne morate biti psiholog: susret je za uživanje, a ne psihološka seansa.
+
+U cenu su uključeni lagani švedski sto i čaj. Vino i proseko se plaćaju posebno, a bezalkoholna pića možete doneti svoja. Prijava je obavezna, u privatnim porukama na @yuliyacom.
+
+Mesto: nova adresa kluba, KC Emigrantka, Čelopečka 10-1.
+
+Vreme: nedelja, 6. decembar, okupljanje u 17.00, početak projekcije u 17.30.
+
+Cena: 1.500 dinara.
+
+Jezik: ruski.",17:30,1500,КЦ Эмигрантка,"Čelopečka 10-1, 11050 Beograd","44.805648,20.480676",https://t.me/vstrechi_v_belgrade/13473,@vstrechi_v_belgrade,https://t.me/yuliyacom,Киноклуб «Кино после кино»,https://t.me/kinopsychannel,,,,,,"кино, киноклуб, Дэвид Роберт Митчелл, неонуар, психология, обсуждение, Эмигрантка","cinema, film club, David Robert Mitchell, neo-noir, psychology, discussion, Emigrantka","film, filmski klub, Dejvid Robert Mičel, neo-noar, psihologija, razgovor, Emigrantka"
+12/5/2026,12/5/2026,12/4/2026,4414,Person,Валентина Лагойская,https://www.instagram.com/purpur.place/,ru,EducationEvent,Аштанга-йога для начинающих в PurPur: воркшоп с Валентиной Лагойской,Ashtanga for Beginners at PurPur: introductory workshop with Valentina Lagoyskaya,Aštanga joga za početnike u PurPuru: radionica sa Valentinom Lagojskom,https://raw.githubusercontent.com/newsgl/arsposters/main/4414-AshtangaPurPur.webp,,Master classes,"Вводный воркшоп по аштанга-йоге для тех, кто давно хотел попробовать и не знал, с чего начать: теория метода, практика части первой серии и чайная церемония в конце. Суббота 5 декабря, с 10:00 до 13:00, 2000 динаров.","An introductory Ashtanga workshop for anyone who has wanted to try it but did not know where to start: the theory of the method, part of the Primary Series in practice and a tea ceremony at the end. Saturday 5 December, 10:00 to 13:00, 2,000 dinars. In Russian.","Uvodna radionica aštanga joge za one koji su odavno želeli da probaju, a nisu znali odakle da počnu: teorija metode, praksa dela prve serije i čajna ceremonija na kraju. Subota, 5. decembar, od 10.00 do 13.00, 2.000 dinara. Na ruskom.","Аштанга давно в планах, но непонятно, с чего начать? Как раз для этого **Валентина Лагойская** проводит в студии йоги и массажа PurPur вводный воркшоп для начинающих.
+
+Первая часть теоретическая. Валентина расскажет об истории аштанга-йоги и о том, как устроен майсор-класс (он назван по индийскому городу Майсуру, где метод преподавал К. Паттабхи Джойс). Дальше основы метода: как дыхание связано с движением, что такое бандхи и зачем направлять взгляд в определённую точку, дришти.
+
+Во второй части практика: часть последовательности первой серии с учётом особенностей каждого участника. Отдельно речь пойдёт о том, как начать самостоятельную практику и сделать её регулярной в комфортном темпе. Валентина ответит на вопросы и разберёт распространённые мифы об аштанге.
+
+После практики чайная церемония. По анонсу само занятие длится около двух часов, плюс чай.
+
+Записаться можно через Instagram студии PurPur.
+
+Место: PurPur, Gajeva 5, 4-й этаж, квартира 10.
+
+Время: суббота, 5 декабря, с 10:00 до 13:00 (практика около двух часов и чай).
+
+Цена: 2000 динаров.
+
+Язык: русский.","Ashtanga has been on your list for a while, but you are not sure where to begin? **Valentina Lagoyskaya** is running an introductory workshop for beginners at PurPur, a yoga and massage studio.
+
+The first part is theory. Valentina covers the history of Ashtanga yoga and how a Mysore class works (it is named after the Indian city of Mysore, where K. Pattabhi Jois taught the method). Then come the basics: how breath connects with movement, what bandhas are and why you fix your gaze on a particular point, the drishti.
+
+The second part is practice: part of the Primary Series sequence, adapted to each participant. Valentina also explains how to start practising on your own and make it a regular habit at a comfortable pace, answers questions and goes through common myths about Ashtanga.
+
+A tea ceremony follows the practice. According to the announcement, the session itself takes about two hours, plus tea.
+
+Sign up through PurPur's Instagram.
+
+Venue: PurPur, Gajeva 5, 4th floor, flat 10.
+
+Time: Saturday 5 December, 10:00 to 13:00 (about two hours of practice, then tea).
+
+Price: 2,000 dinars.
+
+Language: Russian.","Aštanga vam je odavno u planu, a ne znate odakle da počnete? Upravo zato **Valentina Lagojska** u studiju za jogu i masažu PurPur drži uvodnu radionicu za početnike.
+
+Prvi deo je teorijski. Valentina će ispričati istoriju aštanga joge i objasniti kako izgleda majsor čas (ime je dobio po indijskom gradu Majsoru, gde je metodu predavao K. Patabi Džojs). Zatim slede osnove metode: kako je disanje povezano sa pokretom, šta su bandhe i zašto se pogled usmerava u određenu tačku, drišti.
+
+Drugi deo je praksa: deo sekvence prve serije, prilagođen mogućnostima svakog učesnika. Biće reči i o tome kako započeti samostalnu praksu i učiniti je redovnom, u tempu koji vam prija. Valentina će odgovoriti na pitanja i razložiti česte mitove o aštangi.
+
+Posle prakse sledi čajna ceremonija. Prema najavi, sam čas traje oko dva sata, uz čaj.
+
+Prijave preko Instagram profila studija PurPur.
+
+Mesto: PurPur, Gajeva 5, četvrti sprat, stan 10.
+
+Vreme: subota, 5. decembar, od 10.00 do 13.00 (praksa oko dva sata i čaj).
+
+Cena: 2.000 dinara.
+
+Jezik: ruski.",10:00,2000,PurPur,"Gajeva 5, 11050 Beograd","44.799460,20.487540",https://t.me/vstrechi_v_belgrade/13480,@vstrechi_v_belgrade,https://www.instagram.com/purpur.place/,PurPur,https://www.instagram.com/purpur.place/,,,,,,"йога, аштанга, воркшоп, для начинающих, PurPur, на русском","yoga, Ashtanga, workshop, for beginners, PurPur, in Russian","joga, aštanga, radionica, za početnike, PurPur, na ruskom"
+12/12/2026,12/12/2026,12/4/2026,4415,Person,Юлия Калашникова,https://luma.com/o9w2ovuf,ru,EducationEvent,«Магия голоса» в Future: мастер-класс по технике речи с Юлией Калашниковой,“The Magic of Voice” at Future: speech workshop with Yulia Kalashnikova,„Magija glasa“ u prostoru Future: radionica govora sa Julijom Kalašnjikovom,https://raw.githubusercontent.com/newsgl/arsposters/main/4415-MagiyaGolosaFuture.webp,,Master classes,"Практический мастер-класс по технике речи и ораторскому мастерству с Юлией Калашниковой, актрисой, теле- и радиоведущей: работа с зажимами и дыханием, упражнения на артикуляцию и дикцию. Суббота 12 декабря, с 16:00 до 18:00, 1500 динаров, регистрация обязательна.","A hands-on workshop on speech technique and public speaking with Yulia Kalashnikova, actress and TV and radio presenter: releasing tension, breathing, articulation and diction exercises. Saturday 12 December, 16:00 to 18:00, 1,500 dinars, registration required. In Russian.","Praktična radionica tehnike govora i javnog nastupa sa Julijom Kalašnjikovom, glumicom, TV i radio voditeljkom: rad sa napetošću u telu i disanjem, vežbe za artikulaciju i dikciju. Subota, 12. decembar, od 16.00 do 18.00, 1.500 dinara, prijava obavezna. Na ruskom.","Голос часто подводит из-за зажимов и волнения, хотя этим инструментом можно управлять. Мастер-класс **«Магия голоса: как говорить, чтобы вас слушали»** как раз об этом, и он практический.
+
+Ведёт его **Юлия Калашникова**: актриса, теле- и радиоведущая, чтец, 20 лет работы в кадре, на сцене и у микрофона. В ноябре она уже проводила в Future мастер-класс по речи «Голос, который слышат».
+
+На занятии:
+
+Работа с напряжением в теле и с дыханием.
+
+Упражнения для артикуляции и дикции.
+
+Мастер-класс подойдёт тем, кто выступает публично, ведёт встречи и презентации, развивает блог, занимается стендапом или импровизацией, и тем, кто хочет избавиться от скованности и звучать убедительнее.
+
+Регистрация на Luma обязательна, мест мало. Приходите в удобной одежде: заниматься будут в носках. На Luma событие представляет Belgrade Improv Hub.
+
+Место: Future, Kneza Danila 61, 1-й этаж, налево белая дверь.
+
+Время: суббота, 12 декабря, с 16:00 до 18:00.
+
+Цена: 1500 динаров.
+
+Язык: русский.","Tension and nerves often make your voice let you down, but a voice is an instrument you can learn to control. **“The Magic of Voice: how to speak so people listen”** is a practical workshop on exactly that.
+
+It is led by **Yulia Kalashnikova**, an actress, TV and radio presenter and reciter with 20 years of work on camera, on stage and at the microphone. In November she already ran a speech workshop at Future called “A Voice That Is Heard”.
+
+What you will work on:
+
+Releasing tension in the body and working with your breath.
+
+Exercises for articulation and diction.
+
+The workshop suits people who speak in public, run meetings and presentations, grow a blog, or do stand-up or improv, and anyone who wants to stop feeling stiff and sound more convincing.
+
+Registration on Luma is required and places are few. Wear comfortable clothes, as you will work in socks. On Luma the event is listed by Belgrade Improv Hub.
+
+Venue: Future, Kneza Danila 61, 1st floor, white door on the left.
+
+Time: Saturday 12 December, 16:00 to 18:00.
+
+Price: 1,500 dinars.
+
+Language: Russian.","Glas nas često izda zbog napetosti i treme, a to je instrument kojim se može upravljati. Radionica **„Magija glasa: kako govoriti da vas slušaju“** posvećena je upravo tome i praktična je.
+
+Vodi je **Julija Kalašnjikova**, glumica, TV i radio voditeljka i recitatorka, sa 20 godina rada pred kamerom, na sceni i za mikrofonom. U novembru je u prostoru Future već držala radionicu govora „Glas koji se čuje“.
+
+Na radionici:
+
+Rad sa napetošću u telu i sa disanjem.
+
+Vežbe za artikulaciju i dikciju.
+
+Radionica je za one koji javno nastupaju, vode sastanke i prezentacije, razvijaju blog, bave se stendapom ili improvizacijom, kao i za sve koji žele da se oslobode ukočenosti i zvuče ubedljivije.
+
+Prijava na Lumi je obavezna, a mesta je malo. Dođite u udobnoj odeći, radi se u čarapama. Na Lumi događaj predstavlja Belgrade Improv Hub.
+
+Mesto: Future, Kneza Danila 61, 1. sprat, bela vrata levo.
+
+Vreme: subota, 12. decembar, od 16.00 do 18.00.
+
+Cena: 1.500 dinara.
+
+Jezik: ruski.",16:00,1500,FUTURE (Kneza Danila 61),"Kneza Danila 61, 11060 Beograd","44.807726,20.480520",https://luma.com/o9w2ovuf,luma.com,https://luma.com/o9w2ovuf,Belgrade Improv Hub,https://luma.com/o9w2ovuf,,,,,,"мастер-класс, ораторское мастерство, техника речи, голос, FUTURE, на русском","workshop, public speaking, speech technique, voice, FUTURE, in Russian","radionica, javni nastup, tehnika govora, glas, FUTURE, na ruskom"
+12/5/2026,12/5/2026,12/4/2026,4416,Organization,Добрые встречи,https://t.me/+jOVGgdHl_SRiN2Yy,ru,EducationEvent,«Покой нам только снится»: адвент-вечер о мире в пространстве «Дела Любви»,"“We only dream of peace”: Advent evening at Dela Lyubvi, in Russian","„Mir nam se samo sanja“: adventsko veče u prostoru Dela Ljubvi, na ruskom",https://raw.githubusercontent.com/newsgl/arsposters/main/4416-AdventDobryeVstrechi.webp,,Lectures,"Адвент-вечер комьюнити «Добрые встречи» о мире с собой, с прошлым, с другими и с обстоятельствами, с небольшой лекцией о тексте Нового Завета, второй свечой Адвента и глинтвейном. Суббота, 5 декабря, 18:00, донат, рекомендуемая сумма 600 динаров, на русском, регистрация заранее.","An Advent evening by the Dobrye Vstrechi community about peace with yourself, your past, other people and circumstances, with a short talk on the New Testament text, the second Advent candle and mulled wine. Saturday 5 December, 18:00, donation, suggested 600 dinars, in Russian, registration in advance.","Adventsko veče zajednice „Dobri susreti“ o miru sa sobom, prošlošću, drugima i okolnostima, uz kratko predavanje o tekstu Novog zaveta, drugu adventsku sveću i kuvano vino. Subota, 5. decembar, 18.00, donacija, preporučeno 600 dinara, na ruskom, uz prijavu unapred.","Как жить в мире с собой и окружающими, когда вокруг столько неопределённости? Об этом предрождественский вечер **«Покой нам только снится»** у **«Добрых встреч»**, белградского комьюнити для знакомств и разговоров. В декабре по традиции Адвента здесь проходят четыре встречи: о надежде, мире, радости и любви, и эта посвящена миру.
+
+Разговор идёт по четырём темам:
+
+Мир с собой: как перестать постоянно сомневаться в себе.
+
+Мир с прошлым: как отпустить ошибки и сожаления.
+
+Мир с другими: как сохранить отношения, если взгляды расходятся.
+
+Мир с обстоятельствами: как жить, когда всё идёт не по плану.
+
+Вопросы рассматривают и с точки зрения христианства, будет небольшая историческая лекция о том, как до наших дней дошёл текст Нового Завета. Зажгут вторую свечу Адвента, на угощение глинтвейн и рождественские сладости.
+
+Верующим быть и знать что-то об Адвенте не обязательно, обсуждают разные мнения. Если вы недавно переехали в Белград и ищете новых знакомых, приходите. Регистрация заранее, чтобы хватило угощения.
+
+Место: пространство «Дела Любви», Kraljice Natalije 28, высокий первый этаж.
+
+Время: суббота, 5 декабря, 18:00.
+
+Цена: донат, рекомендуемая сумма 600 динаров.
+
+Язык: русский.","How do you stay at peace with yourself and others when so much is uncertain? That is the question for **“We only dream of peace”**, a pre-Christmas evening by **Dobrye Vstrechi**, a Belgrade community where people meet and talk about anything. Its four December Advent meetings cover hope, peace, joy and love; this one is about peace.
+
+The conversation covers four topics:
+
+Peace with yourself: how to stop constantly doubting yourself.
+
+Peace with the past: letting go of mistakes and regrets.
+
+Peace with others: keeping relationships when views differ.
+
+Peace with circumstances: living when things don't go to plan.
+
+Part of the discussion takes a Christian view, and a short history talk covers how the New Testament text reached us. The second Advent candle is lit, with mulled wine and Christmas sweets.
+
+You don't need to be a believer or know anything about Advent, and different opinions are discussed. If you have just moved to Belgrade and want to meet people, come along. Register in advance so there is enough food.
+
+Venue: Dela Lyubvi space, Kraljice Natalije 28, raised ground floor.
+
+Time: Saturday 5 December, 18:00.
+
+Price: donation, 600 dinars suggested.
+
+Language: Russian.","Kako živeti u miru sa sobom i drugima kad je oko nas toliko neizvesnosti? O tome je predbožićno veče **„Mir nam se samo sanja“** zajednice **„Dobri susreti“**, u kojoj se ljudi u Beogradu upoznaju i pričaju o raznim temama. U decembru, po adventskoj tradiciji, održavaju četiri večeri: o nadi, miru, radosti i ljubavi, a ova je posvećena miru.
+
+Razgovor ima četiri teme:
+
+Mir sa sobom: kako prestati da stalno sumnjate u sebe.
+
+Mir sa prošlošću: kako pustiti greške i žaljenje.
+
+Mir sa drugima: kako sačuvati odnose kad se pogledi razlikuju.
+
+Mir sa okolnostima: kako živeti kad ništa ne ide po planu.
+
+Pitanja se razmatraju i iz ugla hrišćanstva, uz kratko istorijsko predavanje o tome kako je tekst Novog zaveta stigao do nas. Pali se druga adventska sveća, a posluženje su kuvano vino i božićni slatkiši.
+
+Ne morate biti vernik niti znati išta o Adventu, a razgovara se o različitim mišljenjima. Ako ste se nedavno doselili u Beograd i tražite nova poznanstva, svratite. Prijavite se unapred, zbog posluženja.
+
+Mesto: prostor Dela Ljubvi, Kraljice Natalije 28, visoko prizemlje.
+
+Vreme: subota, 5. decembar, 18.00.
+
+Cena: donacija, preporučeni iznos 600 dinara.
+
+Jezik: ruski.",18:00,0,Дела Любви,"Kraljice Natalije 28, 11000 Beograd","44.812036,20.458469",https://t.me/vstrechi_v_belgrade/13483,@vstrechi_v_belgrade,https://t.me/m/gslugTMFNTMy,Добрые встречи,https://t.me/+jOVGgdHl_SRiN2Yy,,,,,,"Новый год, Адвент, Рождество, встреча, разговор, знакомства, христианство, на русском","New Year, Advent, Christmas, meetup, talk, new friends, Christianity, in Russian","Nova godina, Advent, Božić, susret, razgovor, upoznavanje, hrišćanstvo, na ruskom"
+12/5/2026,12/5/2026,12/4/2026,4417,Organization,Zimska bajka,https://zimskabajka.rs/,,ScreeningEvent,«Один дома» в зимнем кинотеатре ярмарки «Зимняя сказка» в Савском парке,“Home Alone” at the Zimska Bajka winter cinema in Savski park,„Sam u kući“ u Zimskom bioskopu Zimske bajke u Savskom parku,https://raw.githubusercontent.com/newsgl/arsposters/main/4417-OdinDomaZimskaBajka.webp,,Movies,"Зимний кинотеатр под открытым небом на ярмарке «Зимняя сказка» показывает «Один дома» Криса Коламбуса с Маколеем Калкиным. Суббота, 5 декабря, 20:00, вход свободный.","The open-air winter cinema at the Zimska Bajka holiday fair shows “Home Alone” by Chris Columbus, starring Macaulay Culkin. Saturday 5 December, 20:00, free entry.","Zimski bioskop na otvorenom na sajmu Zimska bajka prikazuje „Sam u kući“ Krisa Kolambusa sa Mekolijem Kalkinom. Subota, 5. decembar, 20.00, ulaz slobodan.","На новогодней ярмарке «Зимняя сказка» (Zimska bajka) в Савском парке на Белграде-на-воде работает **зимний кинотеатр** под открытым небом. В субботу вечером там показывают **«Один дома»**, семейную рождественскую комедию 1990 года.
+
+Фильм снял Крис Коламбус, главную роль сыграл Маколей Калкин. Его герой, восьмилетний Кевин, случайно остаётся один дома, когда семья улетает на Рождество в Париж, и ему приходится защищать дом от двух грабителей.
+
+В тот же день на ярмарке днём детская программа, вечером живая музыка. Кинотеатр работает и в другие вечера: в воскресенье, 6 декабря, в 20:00 покажут «Один дома 2: Затерянный в Нью-Йорке». Сама «Зимняя сказка» открыта с 4 декабря по 4 января, с 12:00 до 22:00.
+
+Место: Савский парк, Белград-на-воде, ярмарка «Зимняя сказка», зимний кинотеатр.
+
+Время: суббота, 5 декабря, 20:00.
+
+Вход свободный.
+
+Язык показа в программе не указан.","The Zimska Bajka (Winter Fairy Tale) holiday fair in Savski park at Belgrade Waterfront has an open-air **winter cinema**, and on Saturday evening it shows **“Home Alone”**, the 1990 family Christmas comedy.
+
+Chris Columbus directed the film, and Macaulay Culkin plays the lead: eight-year-old Kevin, who is accidentally left behind when his family flies to Paris for Christmas and has to defend the house from two burglars.
+
+The fair has its own programme the same day, with activities for children in the afternoon and live music in the evening. The cinema runs on other nights too: on Sunday 6 December at 20:00 it shows “Home Alone 2: Lost in New York”. Zimska Bajka is open from 4 December to 4 January, 12:00 to 22:00.
+
+Venue: Savski park, Belgrade Waterfront, Zimska Bajka fair, winter cinema.
+
+Time: Saturday 5 December, 20:00.
+
+Admission is free.
+
+Language: not listed in the programme.","Na novogodišnjem sajmu **Zimska bajka** u Savskom parku na Beogradu na vodi radi Zimski bioskop na otvorenom, a u subotu uveče na programu je **„Sam u kući“**, porodična božićna komedija iz 1990. godine.
+
+Film je režirao Kris Kolambus, a glavnu ulogu igra Mekoli Kalkin: osmogodišnji Kevin slučajno ostaje sam kod kuće kad porodica otputuje u Pariz za Božić, pa mora da brani kuću od dvojice provalnika.
+
+Istog dana na sajmu je preko dana program za decu, a uveče muzika uživo. Bioskop radi i drugih večeri: u nedelju, 6. decembra, u 20.00 prikazuje se „Sam u kući 2: Izgubljen u Njujorku“. Zimska bajka je otvorena od 4. decembra do 4. januara, od 12.00 do 22.00.
+
+Mesto: Savski park, Beograd na vodi, sajam Zimska bajka, Zimski bioskop.
+
+Vreme: subota, 5. decembar, 20.00.
+
+Ulaz je slobodan.
+
+Jezik projekcije nije naveden u programu.",20:00,0,Savski park,"Savski park, Beograd na vodi, Beograd","44.804988,20.451521",https://zimskabajka.rs/program/,@artbelgrad,,Zimska bajka,https://zimskabajka.rs/,,,,,,"Новый год, кино, кино под открытым небом, Один дома, семейное кино, Савский парк, Белград на воде, бесплатно","New Year, cinema, open-air cinema, Home Alone, family film, Savski park, Belgrade Waterfront, free","Nova godina, film, bioskop na otvorenom, Sam u kući, porodični film, Savski park, Beograd na vodi, besplatno"
+12/7/2026,12/7/2026,12/4/2026,4418,Person,Uroš Janjić,https://www.kcb.org.rs/2026/12/zidovi-govore-projekcija-dokumentarnog-filma-i-razgovor/,,ScreeningEvent,«Стены говорят» в Культурном центре Белграда: фильм о граффити и разговор,“Zidovi govore” at Belgrade Cultural Centre: graffiti documentary and talk,„Zidovi govore“ u Kulturnom centru Beograda: film o grafitima i razgovor,https://raw.githubusercontent.com/newsgl/arsposters/main/4418-ZidoviGovoreKCB.webp,,"Movies, Lectures","Документальный фильм Уроша Янича о граффити и муралах Белграда и Сараева, приз за лучший сценарий 73-го Мартовского фестиваля, и разговор после показа с режиссёром и гостями. Понедельник, 7 декабря, 19:00, вход свободный по обязательной регистрации.","Uroš Janjić's documentary about the graffiti and murals of Belgrade and Sarajevo, winner of the best screenplay award at the 73rd Martovski Festival, followed by a discussion with the director and guests. Monday 7 December, 19:00, free entry with required registration.","Dokumentarni film Uroša Janjića o grafitima i muralima Beograda i Sarajeva, nagrađen za najbolji scenario na 73. Martovskom festivalu, a posle projekcije razgovor sa rediteljem i gostima. Ponedeljak, 7. decembar, 19.00, ulaz slobodan uz obaveznu prijavu.","Кому принадлежит публичное пространство и кто может оставить послание на стене города? Документальный фильм **«Стены говорят»** (Zidovi govore, 2025) ищет ответ в граффити и муралах Белграда и Сараева: как в них записываются история, политика и идентичность и что они говорят об обществе.
+
+Режиссёр и сценарист Урош Янич снял фильм в художественном коллективе «Sloboda ili Ništa». В этом году он получил **приз за лучший сценарий** на 73-м Мартовском фестивале, на афише ещё лавры Youth Fest и Post-Cinema Film Festival.
+
+Художники, активисты и знатоки уличного искусства говорят в фильме о стене как о средстве коммуникации и месте свободного высказывания, но и как об инструменте политической пропаганды и нетерпимости.
+
+После показа разговор о связи искусства, политики и активизма и об ответственности за то, что мы видим в городе. Участвуют Лиляна Радошевич (Street Art Belgrade), Марко Милосавлевич (Инициатива молодёжи за права человека), режиссёр Урош Янич и креативный директор коллектива Марияна Лакаландра.
+
+Место: Культурный центр Белграда, зал «Дворана», вход с Kolarčeva 6.
+
+Время: понедельник, 7 декабря, 19:00.
+
+Вход свободный, регистрация обязательна.
+
+Язык фильма: сербский.","Who owns public space, and who gets to leave a message on a city wall? The documentary **“Zidovi govore”** (Walls Speak, 2025) looks for answers in the graffiti and murals of Belgrade and Sarajevo: how history, politics and identity end up on walls, and what that says about society.
+
+Uroš Janjić wrote and directed the film with the art collective Sloboda ili Ništa. This year it won the **best screenplay award** at the 73rd Martovski Festival; the poster also shows Youth Fest and Post-Cinema Film Festival laurels.
+
+Artists, activists and street art experts in the film see the wall as a means of communication and a space for free expression, but also as a tool of political propaganda and intolerance.
+
+After the screening comes a discussion on art, politics and activism and on responsibility for what we see in the city, with Ljiljana Radošević (Street Art Belgrade), Marko Milosavljević (Youth Initiative for Human Rights), director Uroš Janjić and the collective's creative director Marijana Lacalandra.
+
+Venue: Belgrade Cultural Centre, Dvorana hall, entrance from Kolarčeva 6.
+
+Time: Monday 7 December, 19:00.
+
+Admission is free, registration required.
+
+Film language: Serbian.","Kome pripada javni prostor i ko sme da ostavi poruku na zidu grada? Dokumentarni film **„Zidovi govore“** (2025) traži odgovore u grafitima i muralima Beograda i Sarajeva i pokazuje kako se u njih upisuju istorija, politika i identitet i šta te poruke govore o društvu.
+
+Reditelj i scenarista Uroš Janjić snimio je film sa umetničkim kolektivom „Sloboda ili Ništa“. Ove godine film je dobio **nagradu za najbolji scenario** na 73. Martovskom festivalu, a na plakatu su i lovorike Youth Festa i Post-Cinema Film Festivala.
+
+U filmu umetnici, aktivisti i poznavaoci ulične umetnosti govore o ulozi zida: on je sredstvo komunikacije i mesto slobodnog izražavanja, ali i instrument političke propagande i netrpeljivosti.
+
+Posle projekcije je razgovor o odnosu umetnosti, politike i aktivizma i o odgovornosti za ono što vidimo u gradu. Učestvuju Ljiljana Radošević (Street Art Belgrade), Marko Milosavljević (Inicijativa mladih za ljudska prava), reditelj Uroš Janjić i kreativna direktorka kolektiva Marijana Lacalandra.
+
+Mesto: Kulturni centar Beograda, sala „Dvorana“, ulaz iz Kolarčeve 6.
+
+Vreme: ponedeljak, 7. decembar, 19.00.
+
+Ulaz je slobodan, uz obaveznu prijavu.
+
+Jezik: film je na srpskom.",19:00,0,Kulturni centar Beograda,"Knez Mihailova 6, 11000 Beograd","44.815560,20.459802",https://www.kcb.org.rs/2026/12/zidovi-govore-projekcija-dokumentarnog-filma-i-razgovor/,kcb.org.rs,https://docs.google.com/forms/d/e/1FAIpQLSfog_tInfyyhQkr8cTIH41E8XMq6cKxzA0clqD58PhzUZOaug/viewform,Kulturni centar Beograda,https://www.kcb.org.rs/,,,,,,"кино, документальное кино, граффити, стрит-арт, обсуждение, Культурный центр Белграда, бесплатно","cinema, documentary, graffiti, street art, discussion, Belgrade Cultural Centre, free","film, dokumentarni film, grafiti, ulična umetnost, razgovor, Kulturni centar Beograda, besplatno"
+12/10/2026,12/10/2026,12/4/2026,4419,Person,Tamara Kostić,https://www.dksg.rs/,,EducationEvent,«Научись учиться» в ДК «Студенческий город»: мастерская перед январской сессией,“Learn how to learn” at Studentski grad Cultural Centre: study skills workshop,„Nauči da učiš“ u DK Studentski grad: radionica pred januarski rok,https://raw.githubusercontent.com/newsgl/arsposters/main/4419-NauciDaUcisDKSG.webp,,"Master classes, Lectures","Психолог образования Тамара Костич открывает цикл из четырёх бесплатных мастерских для студентов о том, как подготовиться к январской сессии без лишнего стресса и прокрастинации. Четверг, 10 декабря, 19:00, вход свободный, на сербском.","Educational psychologist Tamara Kostić opens a series of four free workshops for students on preparing for the January exams without unnecessary stress or procrastination. Thursday 10 December, 19:00, free entry, in Serbian.","Psiholog obrazovanja Tamara Kostić otvara ciklus od četiri besplatne radionice za studente: kako se pripremiti za januarski rok bez suvišnog stresa i prokrastinacije. Četvrtak, 10. decembar, 19.00, ulaz slobodan.","Для студентов, которые готовятся к январской сессии, Дом культуры «Студенческий город» в рамках своей трибунной программы устраивает бесплатный цикл мастерских **«Научись учиться»** (Nauči da učiš). Ведёт его психолог образования **Тамара Костич**, а цель простая: подготовиться к экзаменам без лишнего стресса и прокрастинации.
+
+В цикле четыре части:
+
+«Стратегия учёбы: половина дела» (Strategija učenja je pola posla).
+
+«Как продержаться до января» (Kako da istraješ do januara).
+
+«Техники учёбы, которые экономят время» (Tehnike učenja koje ti štede vreme).
+
+«Уверенность на экзамене» (Samopouzdanje na ispitu).
+
+Эта встреча первая из двух декабрьских, вторая пройдёт в четверг, 24 декабря, тоже в 19:00. Январские даты пока не объявлены. Какая тема на какой встрече, в анонсе прямо не сказано; по порядку на афише цикл начинается со стратегии учёбы.
+
+Место: ДК «Студенческий город», административное здание, Bulevar Zorana Đinđića 179, Новый Белград.
+
+Время: четверг, 10 декабря, 19:00.
+
+Вход свободный.
+
+Язык: сербский.","If you are preparing for the January exam period, Studentski grad Cultural Centre (DKSG) runs a free series of workshops called **“Learn how to learn”** (Nauči da učiš) as part of its talks programme. Educational psychologist **Tamara Kostić** leads the sessions, and the goal is to get ready for the exams without unnecessary stress or procrastination.
+
+The series has four parts:
+
+“A study strategy is half the job” (Strategija učenja je pola posla).
+
+“How to hold out until January” (Kako da istraješ do januara).
+
+“Study techniques that save you time” (Tehnike učenja koje ti štede vreme).
+
+“Confidence in the exam” (Samopouzdanje na ispitu).
+
+This is the first of two December sessions; the second is on Thursday 24 December, also at 19:00. January dates have not been announced yet. The announcement does not say which topic goes with which session, though the poster lists the study strategy first.
+
+Venue: Studentski grad Cultural Centre, administrative building, Bulevar Zorana Đinđića 179, New Belgrade.
+
+Time: Thursday 10 December, 19:00.
+
+Admission is free.
+
+Language: Serbian.","Ako se spremate za januarski rok, Dom kulture Studentski grad u okviru Tribinskog programa organizuje besplatan ciklus radionica **„Nauči da učiš“**. Vodi ih psiholog obrazovanja **Tamara Kostić**, a cilj je da se za ispite pripremite bez suvišnog stresa i prokrastinacije.
+
+Ciklus ima četiri dela:
+
+„Strategija učenja je pola posla“.
+
+„Kako da istraješ do januara“.
+
+„Tehnike učenja koje ti štede vreme“.
+
+„Samopouzdanje na ispitu“.
+
+Ovo je prvi od dva decembarska susreta, drugi je u četvrtak, 24. decembra, takođe u 19.00. Januarski termini još nisu objavljeni. U najavi ne piše koja tema ide na koji susret, ali je na plakatu strategija učenja navedena prva.
+
+Mesto: DK Studentski grad, Upravna zgrada DKSG, Bulevar Zorana Đinđića 179, Novi Beograd.
+
+Vreme: četvrtak, 10. decembar, 19.00.
+
+Ulaz je slobodan.
+
+Jezik: srpski.",19:00,0,Dom kulture Studentski grad,"Bulevar Zorana Đinđića 179, 11070 Novi Beograd","44.824750,20.400604",https://t.me/free_belgrade/3995,@free_belgrade,,Dom kulture Studentski grad,https://www.dksg.rs/,,,,,,"мастерская, студенты, учёба, экзамены, психология, ДК Студенческий город, бесплатно","workshop, students, studying, exams, psychology, Studentski grad, free","radionica, studenti, učenje, ispiti, psihologija, Studentski grad, besplatno"
+12/24/2026,12/24/2026,12/4/2026,4420,Person,Tamara Kostić,https://www.dksg.rs/,,EducationEvent,«Научись учиться» в ДК «Студенческий город»: мастерская перед январской сессией,“Learn how to learn” at Studentski grad Cultural Centre: study skills workshop,„Nauči da učiš“ u DK Studentski grad: radionica pred januarski rok,https://raw.githubusercontent.com/newsgl/arsposters/main/4420-NauciDaUcisDKSG.webp,,"Master classes, Lectures","Вторая декабрьская встреча бесплатного цикла мастерских «Научись учиться»: психолог образования Тамара Костич помогает студентам подготовиться к январской сессии без лишнего стресса. Четверг, 24 декабря, 19:00, вход свободный, на сербском.","The second December session of the free “Learn how to learn” series, where educational psychologist Tamara Kostić helps students prepare for the January exams without unnecessary stress. Thursday 24 December, 19:00, free entry, in Serbian.","Drugi decembarski susret besplatnog ciklusa „Nauči da učiš“, na kom psiholog obrazovanja Tamara Kostić pomaže studentima da se bez suvišnog stresa pripreme za januarski rok. Četvrtak, 24. decembar, 19.00, ulaz slobodan.","Цикл бесплатных мастерских **«Научись учиться»** (Nauči da učiš) в Доме культуры «Студенческий город» рассчитан на студентов, которые готовятся к январской сессии. Это вторая из двух декабрьских встреч, первая назначена на 10 декабря. Январские даты пока не объявлены.
+
+Ведёт цикл психолог образования **Тамара Костич**. Задача практическая: подойти к экзаменам подготовленным, без лишнего стресса и прокрастинации. Всего в цикле четыре части:
+
+«Стратегия учёбы: половина дела».
+
+«Как продержаться до января».
+
+«Техники учёбы, которые экономят время».
+
+«Уверенность на экзамене».
+
+Какая тема достанется встрече 24 декабря, в анонсе не сказано. Мастерская входит в трибунную программу ДКСГ и проходит в административном здании на Бульваре Зорана Джинджича.
+
+Место: ДК «Студенческий город», административное здание, Bulevar Zorana Đinđića 179, Новый Белград.
+
+Время: четверг, 24 декабря, 19:00.
+
+Вход свободный.
+
+Язык: сербский.","The free **“Learn how to learn”** (Nauči da učiš) workshops at Studentski grad Cultural Centre are meant for students getting ready for the January exam period. This is the second of two December sessions; the first is on 10 December, and January dates have not been announced yet.
+
+Educational psychologist **Tamara Kostić** runs the series, and the aim is practical: to reach the exams prepared, without unnecessary stress or procrastination. It has four parts:
+
+“A study strategy is half the job”.
+
+“How to hold out until January”.
+
+“Study techniques that save you time”.
+
+“Confidence in the exam”.
+
+The announcement does not say which topic is scheduled for 24 December. The workshops are part of the DKSG talks programme and take place in its administrative building on Bulevar Zorana Đinđića.
+
+Venue: Studentski grad Cultural Centre, administrative building, Bulevar Zorana Đinđića 179, New Belgrade.
+
+Time: Thursday 24 December, 19:00.
+
+Admission is free.
+
+Language: Serbian.","Besplatne radionice **„Nauči da učiš“** u Domu kulture Studentski grad namenjene su studentima koji se spremaju za januarski rok. Ovo je drugi od dva decembarska susreta, prvi je 10. decembra, a januarski termini još nisu objavljeni.
+
+Ciklus vodi psiholog obrazovanja **Tamara Kostić**, a cilj je praktičan: da na ispite stignete spremni, bez suvišnog stresa i prokrastinacije. Ima četiri dela:
+
+„Strategija učenja je pola posla“.
+
+„Kako da istraješ do januara“.
+
+„Tehnike učenja koje ti štede vreme“.
+
+„Samopouzdanje na ispitu“.
+
+U najavi ne piše koja je tema na rasporedu 24. decembra. Radionice su deo Tribinskog programa i održavaju se u Upravnoj zgradi DKSG na Bulevaru Zorana Đinđića.
+
+Mesto: DK Studentski grad, Upravna zgrada DKSG, Bulevar Zorana Đinđića 179, Novi Beograd.
+
+Vreme: četvrtak, 24. decembar, 19.00.
+
+Ulaz je slobodan.
+
+Jezik: srpski.",19:00,0,Dom kulture Studentski grad,"Bulevar Zorana Đinđića 179, 11070 Novi Beograd","44.824750,20.400604",https://t.me/free_belgrade/3995,@free_belgrade,,Dom kulture Studentski grad,https://www.dksg.rs/,,,,,,"мастерская, студенты, учёба, экзамены, психология, ДК Студенческий город, бесплатно","workshop, students, studying, exams, psychology, Studentski grad, free","radionica, studenti, učenje, ispiti, psihologija, Studentski grad, besplatno"
+11/9/2026,12/8/2026,12/4/2026,4421,Person,Milorad Bata Mihailović,https://galerijarima.com/milorad-bara-mihailovic-37-bg/,,Festival,Выставка Милорада Баты Михайловича в галерее RIMA: парижские годы 1962-1975,"Milorad Bata Mihailović at Gallery RIMA: central period in Paris, 1962-1975",Središnje pariske godine Milorada Bate Mihailovića (1962-1975) u Galeriji RIMA,https://raw.githubusercontent.com/newsgl/arsposters/main/4421-MihailovicGalerijaRima.webp,,Festivals,"Картины Милорада Баты Михайловича парижского периода 1962-1975 годов, когда сложился его узнаваемый почерк между фигуративностью и свободной трансформацией формы. Выставка идёт до вторника, 8 декабря: её ещё можно увидеть в субботу, 5 декабря, с 11:00 до 18:00 и во вторник, 8 декабря, с 12:00 до 19:00, вход свободный.","Paintings from Milorad Bata Mihailović's Paris period, 1962-1975, when his style took shape between figuration and a free transformation of form. On until Tuesday 8 December: you can still see it on Saturday 5 December, 11:00 to 18:00, and on Tuesday 8 December, 12:00 to 19:00, free entry.","Slike Milorada Bate Mihailovića iz pariskog perioda 1962-1975, kada se oblikovao njegov prepoznatljivi rukopis između figurativnosti i slobodne transformacije forme. Izložba traje do utorka, 8. decembra: još se može videti u subotu, 5. decembra, od 11.00 do 18.00 i u utorak, 8. decembra, od 12.00 do 19.00, ulaz slobodan.","Милорад Бата Михайлович (1923-2011) переехал в Париж в 1952 году, и именно там в шестидесятые и первой половине семидесятых сложился его узнаваемый почерк: между фигуративностью и свободной трансформацией формы. Галерея RIMA показывает картины этого центрального парижского периода, **1962-1975**.
+
+Михайлович был одним из ключевых сербских художников второй половины XX века и академиком САНУ. По тексту к выставке Софии Ж. Миленкович, в эти годы он много выставлялся в Париже и по Европе. Важную роль сыграло сотрудничество с парижской галереей **Ariel** и её галеристом Жаном Полаком: персональные выставки там прошли в 1961, 1963, 1966, 1970 и 1974 годах. Его работы показывали также в Гааге, Брюсселе, Копенгагене, Лондоне, Лилле, Риме, Осло и Умео.
+
+В 1965 году в Салоне Модерной галереи в Белграде художник впервые показал домашней публике абстрактные работы парижского периода.
+
+Выставка открыта до вторника, 8 декабря. В воскресенье и понедельник галерея закрыта, так что до закрытия остаются суббота, 5 декабря, и вторник, 8 декабря.
+
+Место: галерея RIMA, Pariska 8.
+
+Время: до 8 декабря; со вторника по пятницу с 12:00 до 19:00, в субботу с 11:00 до 18:00, воскресенье и понедельник закрыто.
+
+Вход свободный.","Milorad Bata Mihailović (1923-2011) moved to Paris in 1952, and it was there, through the sixties and the first half of the seventies, that he arrived at the style he is known for, somewhere between figuration and a free transformation of form. Gallery RIMA shows paintings from this central Paris period, **1962-1975**.
+
+Mihailović is one of the most important Serbian painters of the second half of the 20th century and was a member of the Serbian Academy of Sciences and Arts (SANU). According to the exhibition text by Sofija Ž. Milenković, in those years he exhibited a great deal in Paris and around Europe. His work with the Paris gallery **Ariel** and its gallerist Jean Pollak was especially important: he had solo shows there in 1961, 1963, 1966, 1970 and 1974. He also exhibited in The Hague, Brussels, Copenhagen, London, Lille, Rome, Oslo and Umeå.
+
+In 1965, at the Salon of the Modern Gallery in Belgrade, he showed his abstract Paris works to audiences at home for the first time.
+
+The exhibition closes on Tuesday 8 December. The gallery is closed on Sundays and Mondays, so the days left are Saturday 5 December and Tuesday 8 December.
+
+Venue: Gallery RIMA, Pariska 8.
+
+Time: until 8 December; Tuesday to Friday 12:00 to 19:00, Saturday 11:00 to 18:00, closed Sunday and Monday.
+
+Admission is free.","Milorad Bata Mihailović (1923-2011) preselio se u Pariz 1952. godine i tamo je tokom šezdesetih i prve polovine sedamdesetih oblikovao svoj prepoznatljivi rukopis, između figurativnosti i slobodne transformacije forme. Galerija RIMA prikazuje slike iz tog središnjeg pariskog perioda, **1962-1975**.
+
+Mihailović je jedan od ključnih srpskih slikara druge polovine XX veka i bio je akademik SANU. Prema tekstu Sofije Ž. Milenković uz izložbu, tih godina je mnogo izlagao u Parizu i po Evropi. Važnu ulogu imala je saradnja sa pariskom galerijom **Ariel** i njenim galeristom Žanom Polakom, gde je imao samostalne izložbe 1961, 1963, 1966, 1970. i 1974. godine. Izlagao je i u Hagu, Briselu, Kopenhagenu, Londonu, Lilu, Rimu, Oslu i Umeou.
+
+Domaćoj publici je apstraktne radove iz pariskog perioda prvi put pokazao 1965. godine, u Salonu Moderne galerije u Beogradu.
+
+Izložba traje do utorka, 8. decembra. Nedeljom i ponedeljkom galerija ne radi, pa su do zatvaranja ostali subota, 5. decembar, i utorak, 8. decembar.
+
+Mesto: Galerija RIMA, Pariska 8.
+
+Vreme: do 8. decembra; od utorka do petka od 12.00 do 19.00, subotom od 11.00 do 18.00, nedeljom i ponedeljkom zatvoreno.
+
+Ulaz je slobodan.",12:00,0,Galerija RIMA,"Pariska 8, 11000 Beograd","44.818789,20.450919",https://galerijarima.com/milorad-bara-mihailovic-37-bg/,@muzejiubeogradu,,Galerija RIMA,https://galerijarima.com/,,,,,,"выставка, живопись, абстракция, Милорад Бата Михайлович, галерея, Дорчол, бесплатно","exhibition, painting, abstraction, Milorad Bata Mihailović, gallery, Dorćol, free","izložba, slikarstvo, apstrakcija, Milorad Bata Mihailović, galerija, Dorćol, besplatno"
+12/6/2026,12/6/2026,12/4/2026,4422,Person,Ольга Демидова,https://t.me/stopugroza_serbia,ru,ChildrensEvent,«Продвинутый пешеход: непогода и зима» в «Среде обитания»: тренинг для детей,Kids' road safety at Sreda Obitaniya: “Advanced Pedestrian: Bad Weather and Winter”,„Napredni pešak: nevreme i zima“ u Sredi obitanija: trening bezbednosti za decu,https://raw.githubusercontent.com/newsgl/arsposters/main/4422-ProdvinutyjPeshekhodSredaObitaniya.webp,,"Kids, Master classes","Тренинг школы детской безопасности «Стоп угроза» для детей от 7 до 11 лет, которые уже сами ходят, например, из школы домой: как темнота, дождь, снег и гололёд меняют знакомый маршрут. Воскресенье 6 декабря, с 16:00 до 17:30, 1500 динаров, на русском.","A road safety training from the Stop Ugroza children's safety school for kids aged 7 to 11 who already walk on their own, say from school to home: how darkness, rain, snow and ice change a familiar route. Sunday 6 December, 16:00 to 17:30, 1,500 dinars, in Russian.","Trening škole dečje bezbednosti „Stop ugroza“ za decu od 7 do 11 godina koja već sama idu, recimo od škole do kuće: kako mrak, kiša, sneg i poledica menjaju poznati put. Nedelja, 6. decembar, od 16.00 do 17.30, 1.500 dinara, na ruskom.","Ребёнок уже сам ходит из школы домой и знает дорогу. Но осенью и зимой на обратном пути часто темно, идёт дождь или снег, а у перехода скользко. Тренинг «Продвинутый пешеход: непогода и зима» школы детской безопасности **«Стоп угроза»** о том, как эти условия меняют привычный маршрут.
+
+Темы занятия:
+
+Видимость глазами водителя: что водитель может разглядеть в дождь, снег, туман и сумерки и как одежда и светоотражатели влияют на то, заметят ли ребёнка.
+
+Тормозной путь: почему на мокром асфальте, снегу и льду машине нужно разное расстояние, чтобы остановиться.
+
+Переход и гололёд: как идти по скользкому тротуару, как проверить обзор и когда лучше выбрать другой переход.
+
+Санки, ледянки и ватрушки: как понять, можно ли вообще съезжать с этой горки, как безопасно падать и чего делать точно не стоит.
+
+Ведёт **Ольга Демидова**, тренер по детской безопасности, педагог-психолог, кандидат психологических наук. Запись на сайте школы stopugroza.rs.
+
+Место: «Среда обитания», Šafarikova 6.
+
+Время: воскресенье, 6 декабря, с 16:00 до 17:30.
+
+Цена: 1500 динаров.
+
+Возраст: от 7 до 11 лет.
+
+Язык: русский.","Your child already walks home from school alone and knows the way. In autumn and winter, though, that walk often happens in the dark, in rain or snow, with ice at the crossing. This training from the **Stop Ugroza** children's safety school is about how those conditions change a familiar route.
+
+Topics:
+
+Seeing through a driver's eyes: what a driver can make out in rain, snow, fog and twilight, and how clothing and reflectors affect whether a child gets noticed.
+
+Braking distance: why a car needs a different distance to stop on wet asphalt, on snow and on ice.
+
+Crossings and black ice: how to walk on a slippery pavement, how to check the view and when to pick a different crossing.
+
+Sledges, snow saucers and tubes: how to tell whether a slope is fine to ride at all, how to fall safely and what never to do.
+
+The trainer is **Olga Demidova**, a children's safety trainer, educational psychologist and PhD in psychology. Sign-up is on the school's website, stopugroza.rs.
+
+Venue: Sreda Obitaniya, Šafarikova 6.
+
+Time: Sunday 6 December, 16:00 to 17:30.
+
+Price: 1,500 dinars.
+
+Age: 7 to 11.
+
+Language: Russian.","Dete već samo ide od škole do kuće i zna put. Ali u jesen i zimu na povratku je često mrak, pada kiša ili sneg, a kod prelaza je klizavo. Trening „Napredni pešak: nevreme i zima“ škole dečje bezbednosti **„Stop ugroza“** govori o tome kako ti uslovi menjaju poznati put.
+
+Teme:
+
+Vidljivost iz ugla vozača: šta vozač može da vidi po kiši, snegu, magli i u sumrak i kako odeća i reflektujući elementi utiču na to da li će dete biti primećeno.
+
+Put kočenja: zašto je automobilu na mokrom asfaltu, snegu i ledu potrebna različita razdaljina da se zaustavi.
+
+Prelaz i poledica: kako hodati po klizavom trotoaru, kako proveriti preglednost i kada je bolje izabrati drugi prelaz.
+
+Sanke, plastični klizači i gume za sankanje: kako proceniti da li se sa brda uopšte sme spuštati, kako bezbedno pasti i šta nikako ne treba raditi.
+
+Vodi **Olga Demidova**, trenerka dečje bezbednosti, pedagog-psiholog i kandidat psiholoških nauka. Prijave na sajtu škole stopugroza.rs.
+
+Mesto: Sreda obitanija, Šafarikova 6.
+
+Vreme: nedelja, 6. decembar, od 16.00 do 17.30.
+
+Cena: 1.500 dinara.
+
+Uzrast: od 7 do 11 godina.
+
+Jezik: ruski.",16:00,1500,Среда обитания,"Šafarikova 6, 11000 Beograd","44.816038,20.467220",https://t.me/obitaniya_sreda/2348,@obitaniya_sreda,https://stopugroza.rs/locations/sreda-obitaniya/schedule,Стоп угроза,https://stopugroza.rs/,,,7-11,,,"безопасность, ПДД, пешеход, тренинг, для детей, Среда обитания, на русском","safety, road safety, pedestrian, training, for kids, Sreda Obitaniya, in Russian","bezbednost, saobraćaj, pešak, trening, za decu, Sreda obitanija, na ruskom"
+12/5/2026,12/5/2026,12/4/2026,4423,Organization,Киноклуб «20 стульев»,https://t.me/CinemaClub20chairs,ru,ScreeningEvent,Киноклуб «20 стульев» в «Среде обитания»: «Синий бархат» Дэвида Линча,20 Chairs film club at Sreda Obitaniya: David Lynch's “Blue Velvet”,Filmski klub „20 stolica“ u Sredi obitanija: „Plavi somot“ Dejvida Linča,https://raw.githubusercontent.com/newsgl/arsposters/main/4423-SinijBarkhat20Stulev.webp,,Movies,"Смотрим «Синий бархат» Дэвида Линча (США, 1986) в оригинале с русскими субтитрами, а потом два часа обсуждаем фильм в комнате с синими стенами. Суббота 5 декабря, с 18:00 до 22:00, 1000 динаров, вдвоём 1600.","Watch David Lynch's “Blue Velvet” (USA, 1986) in English with Russian subtitles, then spend two hours talking it over in a room with blue walls. Saturday 5 December, 18:00 to 22:00, 1,000 dinars, 1,600 for two.","Gledamo „Plavi somot“ Dejvida Linča (SAD, 1986) na engleskom sa ruskim titlovima, a zatim dva sata razgovaramo o filmu u sobi sa plavim zidovima. Subota, 5. decembar, od 18.00 do 22.00, 1.000 dinara, za dvoje 1.600.","Из-за болезни отца Джеффри Бомонт на время оставляет столичный колледж и возвращается в родной городок. Неподалёку от дома он находит человеческое ухо, решает провести собственное расследование и оказывается внутри мистической, пугающей и завораживающей истории. Это **«Синий бархат»** Дэвида Линча (Blue Velvet, США, 1986), его показывает киноклуб «20 стульев». В главных ролях Кайл Маклахлен, Изабелла Росселлини, Деннис Хоппер и Лора Дерн, а сам Линч за этот фильм был номинирован на «Оскар» как режиссёр.
+
+Вечер из двух частей:
+
+С 18:00 до 20:00 просмотр на языке оригинала, английском, с русскими субтитрами.
+
+С 20:00 до 22:00 обсуждение в комнате с синими стенами.
+
+Записаться можно в телеграме: @dalya_vizkay.
+
+Место: «Среда обитания», Šafarikova 6.
+
+Время: суббота, 5 декабря, с 18:00 до 22:00.
+
+Цена: 1000 динаров, вдвоём 1600 динаров.
+
+Язык: фильм на английском с русскими субтитрами, обсуждение на русском.","Jeffrey Beaumont leaves his college in the big city for a while because his father is ill, and goes back to his home town. Not far from the house he finds a human ear, decides to investigate on his own and ends up inside a mysterious, frightening and mesmerising story. This is David Lynch's **“Blue Velvet”** (USA, 1986), screened by the 20 Chairs film club. Kyle MacLachlan, Isabella Rossellini, Dennis Hopper and Laura Dern star, and Lynch got an Oscar nomination for Best Director for it.
+
+The evening has two parts:
+
+18:00 to 20:00: the film in the original English with Russian subtitles.
+
+20:00 to 22:00: a discussion in the room with blue walls.
+
+Sign up via @dalya_vizkay on Telegram.
+
+Venue: Sreda Obitaniya, Šafarikova 6.
+
+Time: Saturday 5 December, 18:00 to 22:00.
+
+Price: 1,000 dinars, 1,600 dinars for two.
+
+Language: the film is in English with Russian subtitles, the discussion is in Russian.","Zbog očeve bolesti Džefri Bomont privremeno napušta koledž u prestonici i vraća se u rodni gradić. Nedaleko od kuće pronalazi ljudsko uvo, odlučuje da sam istraži stvar i postaje deo mistične, zastrašujuće i očaravajuće priče. To je **„Plavi somot“** Dejvida Linča (Blue Velvet, SAD, 1986), koji prikazuje filmski klub „20 stolica“. Igraju Kajl Maklaklan, Izabela Roselini, Denis Hoper i Lora Dern, a Linč je za ovaj film bio nominovan za Oskara za režiju.
+
+Veče ima dva dela:
+
+Od 18.00 do 20.00 projekcija na originalnom engleskom sa ruskim titlovima.
+
+Od 20.00 do 22.00 razgovor o filmu u sobi sa plavim zidovima.
+
+Prijave preko Telegrama: @dalya_vizkay.
+
+Mesto: Sreda obitanija, Šafarikova 6.
+
+Vreme: subota, 5. decembar, od 18.00 do 22.00.
+
+Cena: 1.000 dinara, za dvoje 1.600 dinara.
+
+Jezik: film na engleskom sa ruskim titlovima, razgovor na ruskom.",18:00,1000,Среда обитания,"Šafarikova 6, 11000 Beograd","44.816038,20.467220",https://t.me/obitaniya_sreda/2349,@obitaniya_sreda,https://t.me/dalya_vizkay,Среда обитания,https://t.me/obitaniya_sreda,,,,,,"кино, киноклуб, Дэвид Линч, обсуждение, Среда обитания, на русском","cinema, film club, David Lynch, discussion, Sreda Obitaniya, in Russian","film, filmski klub, Dejvid Linč, razgovor, Sreda obitanija, na ruskom"
+12/6/2026,12/6/2026,12/4/2026,4424,Person,Ольга Демидова,https://t.me/stopugroza_serbia,ru,ChildrensEvent,"«Эмоции, тело и забота о себе» в «Среде обитания»: личные границы для подростков","“Emotions, Body and Self-Care” at Sreda Obitaniya: personal boundaries for teens","„Emocije, telo i briga o sebi“ u Sredi obitanija: lične granice za tinejdžere",https://raw.githubusercontent.com/newsgl/arsposters/main/4424-LichnyeGranitsySredaObitaniya.webp,,"Kids, Master classes","Тренинг школы «Стоп угроза» из цикла «Личные границы» для подростков от 12 лет: что происходит с эмоциями и телом, когда неприятно, как сказать об этом, попросить паузу и найти время на отдых. Воскресенье 6 декабря, с 17:30 до 19:00, 1500 динаров, на русском.","A training from the Stop Ugroza school's Personal Boundaries series for teens aged 12 and up: what happens to your emotions and body when something feels wrong, how to say so, ask for a pause and make time to rest. Sunday 6 December, 17:30 to 19:00, 1,500 dinars, in Russian.","Trening iz ciklusa „Lične granice“ škole „Stop ugroza“ za tinejdžere od 12 godina: šta se dešava sa emocijama i telom kad je neprijatno, kako to reći, zatražiti pauzu i naći vreme za odmor. Nedelja, 6. decembar, od 17.30 do 19.00, 1.500 dinara, na ruskom.","О личных границах обычно вспоминают, когда нужно сказать «нет»: кто-то читает твою переписку, обсуждает внешность или продолжает разговор, хотя его попросили остановиться. Тема шире. Личные границы защищают тело, чувства, время, личное пространство и право самому решать, чем делиться, и заботиться о них можно заранее.
+
+Тренинг из цикла **«Личные границы»** школы детской безопасности «Стоп угроза» разбирает знакомые ситуации из школы, дома и общения с друзьями:
+
+Что именно мы защищаем, когда говорим о личных границах.
+
+Что в этот момент происходит с эмоциями и как тело подсказывает, что мы волнуемся, устали или напряжены.
+
+Как понять, что тебе сейчас нужно.
+
+Что и как сказать, когда неприятно, как попросить паузу и обратиться за поддержкой.
+
+Как находить время на сон и отдых и заранее договориться с близкими о том, что помогает восстановиться.
+
+Ведёт **Ольга Демидова**, тренер по детской безопасности, педагог-психолог, кандидат психологических наук.
+
+Место: «Среда обитания», Šafarikova 6.
+
+Время: воскресенье, 6 декабря, с 17:30 до 19:00.
+
+Цена: 1500 динаров.
+
+Возраст: от 12 лет.
+
+Язык: русский.","Personal boundaries usually come up when you need to say no: someone reads your messages, comments on your looks or keeps talking after being asked to stop. The topic is wider than that. Boundaries protect your body, feelings, time, personal space and your right to decide what to share, and you can look after them in advance.
+
+This training from the **Personal Boundaries** series by the Stop Ugroza children's safety school works through familiar situations at school, at home and with friends:
+
+What exactly we protect when we talk about personal boundaries.
+
+What happens to our emotions at that moment, and how the body signals that we are anxious, tired or tense.
+
+How to tell what you need right now.
+
+What to say when something is unpleasant, how to ask for a pause and where to turn for support.
+
+How to find time for sleep and rest, and agree with family in advance on what helps you recover.
+
+The trainer is **Olga Demidova**, a children's safety trainer, educational psychologist and PhD in psychology.
+
+Venue: Sreda Obitaniya, Šafarikova 6.
+
+Time: Sunday 6 December, 17:30 to 19:00.
+
+Price: 1,500 dinars.
+
+Age: 12+.
+
+Language: Russian.","O ličnim granicama obično razmišljamo kad treba reći „ne“: neko čita tvoje poruke, komentariše tvoj izgled ili nastavlja razgovor iako je zamoljen da prestane. Tema je šira od toga. Lične granice štite telo, osećanja, vreme, lični prostor i pravo da sam odlučuješ šta ćeš podeliti, a o njima se može brinuti unapred.
+
+Trening iz ciklusa **„Lične granice“** škole dečje bezbednosti „Stop ugroza“ kroz poznate situacije iz škole, kuće i druženja sa prijateljima prolazi kroz pitanja:
+
+Šta tačno štitimo kad govorimo o ličnim granicama.
+
+Šta se tada dešava sa emocijama i kako nam telo javlja da smo nervozni, umorni ili napeti.
+
+Kako da shvatimo šta nam je u tom trenutku potrebno.
+
+Šta i kako reći kad je neprijatno, kako zatražiti pauzu i potražiti podršku.
+
+Kako naći vreme za san i odmor i unapred se dogovoriti sa bliskima o tome šta nam pomaže da se oporavimo.
+
+Vodi **Olga Demidova**, trenerka dečje bezbednosti, pedagog-psiholog, kandidat psiholoških nauka.
+
+Mesto: Sreda obitanija, Šafarikova 6.
+
+Vreme: nedelja, 6. decembar, od 17.30 do 19.00.
+
+Cena: 1.500 dinara.
+
+Uzrast: od 12 godina.
+
+Jezik: ruski.",17:30,1500,Среда обитания,"Šafarikova 6, 11000 Beograd","44.816038,20.467220",https://t.me/obitaniya_sreda/2350,@obitaniya_sreda,https://stopugroza.rs/locations/sreda-obitaniya/schedule,Стоп угроза,https://stopugroza.rs/,,,12+,,,"психология, личные границы, эмоции, тренинг, для подростков, Среда обитания, на русском","psychology, personal boundaries, emotions, training, for teens, Sreda Obitaniya, in Russian","psihologija, lične granice, emocije, trening, za tinejdžere, Sreda obitanija, na ruskom"
+12/8/2026,12/8/2026,12/4/2026,4425,Organization,Опять эти,https://t.me/standup_beo,ru,ComedyEvent,Открытый микрофон в Polet: андеграундный стендап с Владом Цатуряном,Open mic at Polet: underground stand-up hosted by Vlad Tsaturyan,Otvoreni mikrofon u Poletu: andergraund stand-up sa Vladom Caturjanom,https://raw.githubusercontent.com/newsgl/arsposters/main/4425-OtkrytyjMikrofonPolet.webp,,Stand Up,"Около десятка андеграундных комиков проверяют на зале свежие шутки, ведёт вечер Влад Цатурян. Вторник 8 декабря, вход с 19:00, начало в 19:30, вход за донат, на русском.","About ten underground comedians try out fresh jokes on a live crowd, with Vlad Tsaturyan as host. Tuesday 8 December, doors 19:00, start 19:30, entry by donation, in Russian.","Desetak andergraund komičara isprobava nove šale pred publikom, a veče vodi Vlad Caturjan. Utorak, 8. decembar, ulaz od 19.00, početak u 19.30, ulaz uz donaciju, na ruskom.","Открытый микрофон нужен комикам, чтобы проверить новый материал на живом зале и понять, что работает, а что придётся переделать. По вторникам стендап-проект **«Опять эти»** устраивает такой вечер в Galerija Polet на Цетинской, 15, в комплексе бывшей пивоварни.
+
+На сцену выходят около десятка андеграундных комиков со свежими шутками, ведёт вечер **Влад Цатурян**. Имена комиков в анонсе не названы. Места бронируют через телеграм-бота проекта.
+
+Место: Polet, Cetinjska 15 (комплекс бывшей пивоварни).
+
+Время: вторник, 8 декабря, вход с 19:00, начало в 19:30.
+
+Цена: вход за донат.
+
+Язык: русский.","An open mic is where comedians test new material on a live crowd and find out what works and what needs another pass. On Tuesdays the stand-up project **Opyat Eti** runs one at Galerija Polet on Cetinjska 15, in the former brewery complex.
+
+About ten underground comedians take the stage with fresh jokes, and **Vlad Tsaturyan** hosts. The comedians' names are not given in the announcement. Seats are booked through the project's Telegram bot.
+
+Venue: Polet, Cetinjska 15 (former brewery complex).
+
+Time: Tuesday 8 December, doors 19:00, start 19:30.
+
+Price: entry by donation.
+
+Language: Russian.","Otvoreni mikrofon je mesto gde komičari isprobavaju novi materijal pred živom publikom i vide šta pali, a šta treba preraditi. Utorkom stand-up projekat **„Opjat eti“** organizuje takvo veče u Galeriji Polet u Cetinjskoj 15, u kompleksu nekadašnje pivare.
+
+Na scenu izlazi desetak andergraund komičara sa svežim šalama, a veče vodi **Vlad Caturjan**. Imena komičara u najavi nisu navedena. Mesta se rezervišu preko Telegram bota projekta.
+
+Mesto: Polet, Cetinjska 15 (kompleks nekadašnje pivare).
+
+Vreme: utorak, 8. decembar, ulaz od 19.00, početak u 19.30.
+
+Cena: ulaz uz donaciju.
+
+Jezik: ruski.",19:30,0,Polet,"Cetinjska 15, 11000 Beograd","44.818020,20.465398",https://t.me/standup_beo/2558,@standup_beo,https://t.me/standup_serbia_bot,Опять эти,https://t.me/standup_beo,,,,,,"стендап, открытый микрофон, комики, Polet, донат, на русском","stand-up, open mic, comedians, Polet, donation, in Russian","stand-up, otvoreni mikrofon, komičari, Polet, donacija, na ruskom"
+12/12/2026,12/12/2026,12/4/2026,4426,Organization,Lumos Beograd,https://t.me/Lumos_Beograd,ru,ChildrensEvent,Адвент-календарь в стиле отеля «Плаза» из «Одного дома»: мастер-класс в Lumos,A “Home Alone” Plaza Hotel Advent calendar: scrapbooking workshop at Lumos,Adventski kalendar hotela Plaza iz filma „Sam u kući“: radionica u Lumosu,https://raw.githubusercontent.com/newsgl/arsposters/main/4426-AdventKalendarPlazaLumos.webp,,"Kids, Master classes","Мастер-класс «Рукодельник» в Lumos: в технике скрапбукинга собираем адвент-календарь в виде отеля «Плаза» из «Одного дома», с окошками, за которыми прячутся послания и маленькие сюрпризы. Суббота 12 декабря, с 11:30 до 13:00, 2000 динаров.","A Rukodelnik craft workshop at Lumos: using scrapbooking techniques, you make an Advent calendar shaped like the Plaza Hotel from “Home Alone”, with windows that hide messages and small surprises. Saturday 12 December, 11:30 to 13:00, 2,000 dinars.","Radionica „Rukodeljnik“ u Lumosu: tehnikom skrapbukinga pravimo adventski kalendar u obliku hotela Plaza iz filma „Sam u kući“, sa prozorčićima iza kojih se kriju poruke i mala iznenađenja. Subota, 12. decembar, od 11.30 do 13.00, 2.000 dinara.","Отель «Плаза» в Нью-Йорке, где Кевин Маккалистер жил во второй части «Одного дома», можно собрать из бумаги в виде адвент-календаря. Этим и займутся на мастер-классе **«Рукодельник»** в Lumos, который ведёт мастер Ольга.
+
+Что делают на занятии:
+
+Собирают «тайную» конструкцию с окошками отеля: каждый день открываешь новое окошко и находишь там послание или небольшой сюрприз.
+
+Осваивают базовую технику скрапбукинга, работают со слоями, текстурами и бумагой, чтобы календарь получился своим.
+
+Анонс обращён и к детям, и ко взрослым, возраст в нём не указан. Субботние программы детского центра Lumos для детей 7+ раньше шли на бульваре Деспота Стефана, 7, а это занятие проходит на Врачаре, на улице Луке Вукаловича, 6. Записаться можно у администратора Lumos в телеграме.
+
+Место: Lumos, Луке Вукаловича 6 (Врачар).
+
+Время: суббота, 12 декабря, с 11:30 до 13:00.
+
+Цена: 2000 динаров.
+
+Возраст: в анонсе не указан.
+
+Язык: русский.","The Plaza Hotel in New York, where Kevin McCallister stays in “Home Alone 2: Lost in New York”, can be built out of paper as an Advent calendar. That is the project at the **Rukodelnik** craft workshop at Lumos, led by the craft teacher Olga.
+
+What you do:
+
+Assemble a “secret” structure with hotel windows, so that every day you open a new window and find a message or a small surprise behind it.
+
+Learn basic scrapbooking, working with layers, textures and paper so that the calendar ends up feeling like your own.
+
+The announcement is meant for children and adults alike and gives no age. Lumos is a children's centre whose Saturday programmes for ages 7+ used to run at Bulevar despota Stefana 7; this workshop is at a different address, Luke Vukalovića 6 in Vračar. Book through the Lumos admin on Telegram.
+
+Venue: Lumos, Luke Vukalovića 6 (Vračar).
+
+Time: Saturday 12 December, 11:30 to 13:00.
+
+Price: 2,000 dinars.
+
+Age: not stated in the announcement.
+
+Language: Russian.","Hotel Plaza u Njujorku, u kojem je Kevin Mekalister odseo u filmu „Sam u kući 2: Izgubljen u Njujorku“, može se napraviti od papira kao adventski kalendar. Time se bavi radionica **„Rukodeljnik“** u Lumosu, koju vodi majstorica Olga.
+
+Šta se radi na radionici:
+
+Sklapa se „tajna“ konstrukcija sa prozorima hotela: svakog dana otvarate novi prozorčić i iza njega nalazite poruku ili malo iznenađenje.
+
+Uči se osnovna tehnika skrapbukinga, rad sa slojevima, teksturama i papirom, da bi kalendar ispao baš vaš.
+
+Najava je upućena i deci i odraslima, a uzrast nije naveden. Lumos je dečji centar čiji su subotnji programi za decu od 7 godina ranije bili na Bulevaru despota Stefana 7; ova radionica je na drugoj adresi, u Ulici Luke Vukalovića 6 na Vračaru. Prijave preko administratora Lumosa na Telegramu.
+
+Mesto: Lumos, Luke Vukalovića 6 (Vračar).
+
+Vreme: subota, 12. decembar, od 11.30 do 13.00.
+
+Cena: 2.000 dinara.
+
+Uzrast: u najavi nije naveden.
+
+Jezik: ruski.",11:30,2000,Lumos (Luke Vukalovića 6),"Luke Vukalovića 6, 11000 Beograd","44.802843,20.483207",https://t.me/Lumos_Beograd/1675,@Lumos_Beograd,https://t.me/lumos_Beograd_admin,Lumos Beograd,https://t.me/Lumos_Beograd,,,,,,"Ёлки и спектакли для детей, мастер-класс, адвент-календарь, скрапбукинг, Один дома, Lumos, на русском","Shows and parties for kids, workshop, Advent calendar, scrapbooking, Home Alone, Lumos, in Russian","Predstave i novogodišnji programi za decu, radionica, adventski kalendar, skrapbuking, Sam u kući, Lumos, na ruskom"
+12/26/2026,12/26/2026,12/4/2026,4427,Organization,Lumos Beograd,https://t.me/Lumos_Beograd,ru,ChildrensEvent,«Новый год на Таймс-сквер» в Lumos: праздничный вечер в духе рождественского кино,“New Year in Times Square” at Lumos: a festive evening inspired by Christmas films,„Nova godina na Tajms skveru“ u Lumosu: praznično veče u duhu božićnih filmova,https://raw.githubusercontent.com/newsgl/arsposters/main/4427-NovyjGodLumos.webp,,"Kids, Master classes","Праздничный вечер в Lumos в духе старых рождественских фильмов: плетём венки из живых веток, расписываем имбирные пряники, варим какао с маршмеллоу и смотрим зимние мультфильмы. Суббота 26 декабря, с 16:30 до 20:00, 4000 динаров.","A festive evening at Lumos in the spirit of old Christmas films: wreaths from fresh branches, gingerbread painted with sugar icing, cocoa with marshmallows and winter cartoons. Saturday 26 December, 16:30 to 20:00, 4,000 dinars.","Praznično veče u Lumosu u duhu starih božićnih filmova: venci od živih grančica, medenjaci sa šećernom glazurom, kakao sa marshmallow bombonama i zimski crtani filmovi. Subota, 26. decembar, od 16.30 do 20.00, 4.000 dinara.","На один вечер Lumos превращается в шумный, яркий и нарядный Нью-Йорк из старых рождественских фильмов. Праздник так и называется: **«Новый год на Таймс-сквер»**.
+
+Программа:
+
+Плетут венки из живых веток и наряжают их лентами и игрушками, чтобы украсить дом.
+
+В мини-играх узнают, как встречают Новый год в Нью-Йорке, пишут заветные желания на следующий год и прощаются со всем старым.
+
+Варят какао с маршмеллоу и расписывают имбирные пряники сахарной глазурью.
+
+В финале смотрят добрые зимние мультфильмы.
+
+Дресс-код: любимый новогодний свитер или праздничный костюм.
+
+Субботние программы детского центра Lumos раньше были для детей 7+, а возраст для этого вечера в анонсе не указан. Записываться нужно заранее, у администратора Lumos в телеграме.
+
+Место: Lumos, Косовска 32 (Стари град).
+
+Время: суббота, 26 декабря, с 16:30 до 20:00.
+
+Цена: 4000 динаров.
+
+Возраст: в анонсе не указан.
+
+Язык: русский.","For one evening Lumos turns into the loud, bright, dressed-up New York of old Christmas films. The party is called **“New Year in Times Square”**.
+
+The programme:
+
+Weaving wreaths from fresh branches and decorating them with ribbons and ornaments for your home.
+
+Mini-games about how New York sees in the New Year, then writing down wishes for the year ahead and saying goodbye to everything old.
+
+Making cocoa with marshmallows and painting gingerbread with sugar icing.
+
+Gentle winter cartoons to finish.
+
+Dress code: your favourite Christmas jumper or a party outfit.
+
+Earlier Saturday programmes at the Lumos children's centre were for ages 7+, but the announcement for this evening gives no age. Book in advance through the Lumos admin on Telegram.
+
+Venue: Lumos, Kosovska 32 (Stari Grad).
+
+Time: Saturday 26 December, 16:30 to 20:00.
+
+Price: 4,000 dinars.
+
+Age: not stated in the announcement.
+
+Language: Russian.","Na jedno veče Lumos se pretvara u bučni, šareni i okićeni Njujork iz starih božićnih filmova. Proslava se zove **„Nova godina na Tajms skveru“**.
+
+Program:
+
+Pletu se venci od živih grančica i ukrašavaju trakama i ukrasima, da bi se njima okitio dom.
+
+Kroz mini igre saznaje se kako se Nova godina dočekuje u Njujorku, zapisuju se želje za sledeću godinu i ispraća se sve staro.
+
+Kuva se kakao sa marshmallow bombonama, a medenjaci se oslikavaju šećernom glazurom.
+
+Za kraj, dobri zimski crtani filmovi.
+
+Dres kod: omiljeni novogodišnji džemper ili svečani kostim.
+
+Raniji subotnji programi dečjeg centra Lumos bili su za decu od 7 godina, ali uzrast za ovo veče u najavi nije naveden. Prijave unapred preko administratora Lumosa na Telegramu.
+
+Mesto: Lumos, Kosovska 32 (Stari grad).
+
+Vreme: subota, 26. decembar, od 16.30 do 20.00.
+
+Cena: 4.000 dinara.
+
+Uzrast: u najavi nije naveden.
+
+Jezik: ruski.",16:30,4000,Lumos (Kosovska 32),"Kosovska 32, 11000 Beograd","44.813060,20.464867",https://t.me/Lumos_Beograd/1678,@Lumos_Beograd,https://t.me/lumos_Beograd_admin,Lumos Beograd,https://t.me/Lumos_Beograd,,,,,,"Ёлки и спектакли для детей, праздник, венок, имбирные пряники, мультфильмы, Lumos, на русском, Вечеринки и ёлки на русском","Shows and parties for kids, party, wreath, gingerbread, cartoons, Lumos, in Russian","Predstave i novogodišnji programi za decu, proslava, venac, medenjaci, crtani filmovi, Lumos, na ruskom"
